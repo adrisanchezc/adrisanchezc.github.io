@@ -1,0 +1,55 @@
+# Participación en eventos sin charla, del más reciente al más antiguo.
+- anio: 2021
+  mes: "octubre"
+  evento: "VI Escuela Brasileña de Sistemas Dinámicos"
+  lugar: "Brasil"
+- anio: 2021
+  mes: "octubre"
+  evento: "First Iterations"
+  lugar: "Brasil"
+- anio: 2021
+  mes: "setiembre"
+  evento: "Hyperbolic Interweaving"
+  lugar: "Polonia"
+- anio: 2021
+  mes: "junio"
+  evento: "First Iterations"
+  lugar: "Brasil"
+- anio: 2021
+  mes: "junio"
+  evento: "Uniformly and non-uniformly hyperbolic dynamics"
+  lugar: "Francia"
+- anio: 2021
+  mes: "marzo"
+  evento: "Spring School on Transfer Operators"
+  lugar: "Lausana, Suiza"
+- anio: 2020
+  mes: "febrero"
+  evento: "Three days in dynamical systems at UFRJ"
+  lugar: "Río de Janeiro, Brasil"
+- anio: 2019
+  mes: "julio"
+  evento: "71.ª Reunião Anual da SBPC"
+  lugar: "Mato Grosso do Sul, Brasil"
+  tipo: "expositora"
+- anio: 2018
+  mes: "agosto"
+  evento: "International Congress of Mathematicians"
+  lugar: "Río de Janeiro, Brasil"
+- anio: 2017
+  mes: "octubre"
+  evento: "Semana Nacional de Ciência e Tecnologia"
+  lugar: "Brasilia, Brasil"
+  tipo: "expositora"
+- anio: 2017
+  mes: "julio"
+  evento: "31.º Colóquio Brasileiro de Matemática"
+  lugar: "Río de Janeiro, Brasil"
+- anio: 2017
+  mes: "junio"
+  evento: "Beyond Uniform Hyperbolicity"
+  lugar: "Utah, Estados Unidos"
+- anio: 2016
+  mes: "julio"
+  evento: "International Conference on Dynamical Systems"
+  lugar: "Río de Janeiro, Brasil"
