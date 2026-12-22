@@ -1,0 +1,67 @@
+# Un bloque por ciclo lectivo, del más reciente al más antiguo.
+- ciclo: II ciclo 2026
+  cursos:
+    - sigla: MA1005
+      nombre: Ecuaciones diferenciales
+- ciclo: I ciclo 2026
+  cursos:
+    - sigla: MA1005
+      nombre: Ecuaciones diferenciales
+    - sigla: CA0411
+      nombre: Análisis de datos
+- ciclo: II ciclo 2025
+  cursos:
+    - sigla: SP1320
+      nombre: Análisis real 1
+- ciclo: I ciclo 2025
+  cursos:
+    - sigla: MA0252
+      nombre: Álgebra lineal
+- ciclo: II ciclo 2024
+  cursos:
+    - sigla: MA0550
+      nombre: Ecuaciones diferenciales para la enseñanza
+- ciclo: I ciclo 2024
+  cursos:
+    - sigla: MA0455
+      nombre: Ecuaciones diferenciales ordinarias
+- ciclo: II ciclo 2023
+  cursos:
+    - sigla: MA0755
+      nombre: Ecuaciones en derivadas parciales
+- ciclo: I ciclo 2023
+  cursos:
+    - sigla: MA1005
+      nombre: Ecuaciones diferenciales
+    - sigla: SP1312
+      nombre: Ecuaciones diferenciales II
+- ciclo: II ciclo 2022
+  cursos:
+    - sigla: CA0202
+      nombre: Herramientas de cómputo para el cálculo actuarial
+- ciclo: I ciclo 2022
+  cursos:
+    - sigla: MA0505
+      nombre: Análisis I
+- ciclo: III ciclo 2021
+  cursos:
+    - sigla: MA0455
+      nombre: Ecuaciones diferenciales ordinarias
+- ciclo: II ciclo 2021
+  cursos:
+    - sigla: MA0700
+      nombre: Introducción a los sistemas dinámicos
+    - sigla: MA0455
+      nombre: Ecuaciones diferenciales ordinarias
+- ciclo: I ciclo 2021
+  cursos:
+    - sigla: MA0455
+      nombre: Ecuaciones diferenciales ordinarias
+- ciclo: III ciclo 2020
+  cursos:
+    - sigla: MA0455
+      nombre: Ecuaciones diferenciales ordinarias
+- ciclo: II ciclo 2020
+  cursos:
+    - sigla: MA2210
+      nombre: Ecuaciones diferenciales aplicadas

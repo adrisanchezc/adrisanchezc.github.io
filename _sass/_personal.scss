@@ -1,0 +1,69 @@
+/*******************************************************************************
+ * Listas de cursos y charlas, y figura de la página de investigación
+ ******************************************************************************/
+
+.lista-academica {
+  list-style: none;
+  padding-left: 0;
+
+  li {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .lista-fecha {
+    flex: 0 0 8rem;
+    color: var(--global-text-color);
+    opacity: 0.75;
+  }
+
+  @media (max-width: 576px) {
+    li {
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .lista-fecha {
+      flex-basis: auto;
+    }
+  }
+}
+
+.etiqueta {
+  display: inline-block;
+  padding: 0 0.5rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.25rem;
+  font-size: 0.8rem;
+  color: var(--global-text-color);
+  opacity: 0.75;
+}
+
+.figura-lorenz {
+  margin: 1.5rem 0;
+
+  svg {
+    width: 100%;
+    height: auto;
+  }
+
+  path {
+    fill: none;
+    stroke-width: 1.8;
+  }
+
+  .trayectoria-a {
+    stroke: var(--global-theme-color);
+  }
+
+  .trayectoria-b {
+    stroke: #d9822b;
+  }
+
+  figcaption {
+    font-size: 0.9rem;
+    color: var(--global-text-color);
+    opacity: 0.75;
+  }
+}
