@@ -20,7 +20,7 @@ latest_posts:
   enabled: false
 ---
 
-Soy matemática y actuaria, profesora adjunta de la Escuela de Matemática de la Universidad de Costa Rica e investigadora del CIMPA. Trabajo en sistemas dinámicos y teoría ergódica, sobre todo en el estudio de los exponentes de Lyapunov, y en aplicaciones del aprendizaje automático, la matemática actuarial y la modelación.
+Soy matemática y actuaria, profesora asociada de la Escuela de Matemática de la Universidad de Costa Rica e investigadora del CIMPA. Trabajo en sistemas dinámicos y teoría ergódica, sobre todo en el estudio de los exponentes de Lyapunov, y en aplicaciones del aprendizaje automático, la matemática actuarial y la modelación.
 
 Hice la maestría y el doctorado en el Instituto de Matemática Pura e Aplicada (IMPA), en Río de Janeiro, y un posdoctorado en la Universidade de São Paulo. Antes estudié Matemáticas y Ciencias Actuariales en la Universidad de Costa Rica, donde actualmente curso la Maestría en Estadística.
 
