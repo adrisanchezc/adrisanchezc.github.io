@@ -1,6 +1,8 @@
 # Enlaces que aparecen al pie de la página de inicio, en este orden.
-# Más opciones (scholar_userid, orcid_id, research_gate_profile...): https://github.com/george-gca/jekyll-socials
+# Más opciones (research_gate_profile, x_username...): https://github.com/george-gca/jekyll-socials
 cv_pdf: /assets/pdf/CV_Adriana_Sanchez_Chavarria.pdf
 email: adriana.sanchez_c@ucr.ac.cr
+scholar_userid: eJg1zagAAAAJ
+orcid_id: 0000-0002-7778-3977
 github_username: adrisanchezc
 linkedin_username: adriana-cristina-sánchez-chavarría-9371561b0
