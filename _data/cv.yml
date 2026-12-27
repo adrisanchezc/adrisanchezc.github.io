@@ -1,6 +1,6 @@
 cv:
   name: Adriana Sánchez Chavarría
-  headline: Profesora adjunta, Escuela de Matemática, Universidad de Costa Rica
+  headline: Profesora asociada, Escuela de Matemática, Universidad de Costa Rica
   email: adriana.sanchez_c@ucr.ac.cr
   location: San José, Costa Rica
   website: https://adrisanchezc.github.io
@@ -8,7 +8,7 @@ cv:
   sections:
     Perfil académico:
       - >-
-        Matemática y actuaria, PhD en Matemáticas (IMPA, Brasil), con trayectoria en sistemas dinámicos y teoría ergódica, y en particular en la teoría de los exponentes de Lyapunov. Profesora adjunta de la Universidad de Costa Rica e investigadora del CIMPA. Mi investigación combina resultados teóricos publicados en revistas internacionales con aplicaciones en matemática actuarial, aprendizaje automático y modelación. Actualmente curso la Maestría en Estadística en la UCR.
+        Matemática y actuaria, PhD en Matemáticas (IMPA, Brasil), con trayectoria en sistemas dinámicos y teoría ergódica, y en particular en la teoría de los exponentes de Lyapunov. Profesora asociada de la Universidad de Costa Rica e investigadora del CIMPA. Mi investigación combina resultados teóricos publicados en revistas internacionales con aplicaciones en matemática actuarial, aprendizaje automático y modelación. Actualmente curso la Maestría en Estadística en la UCR.
 
     Formación académica:
       - institution: Universidad de Costa Rica
@@ -48,7 +48,7 @@ cv:
 
     Posiciones académicas:
       - company: Escuela de Matemática, Universidad de Costa Rica
-        position: Profesora adjunta
+        position: Profesora asociada
         location: San José, Costa Rica
         start_date: 2023
         end_date: present
