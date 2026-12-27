@@ -1,189 +1,210 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
-  image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
-
-  social_networks:
-    - network: X
-      username: AlbertEinstein
-    - network: GitHub
-      username: example
-    - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+  name: Adriana Sánchez Chavarría
+  headline: Profesora adjunta, Escuela de Matemática, Universidad de Costa Rica
+  email: adriana.sanchez_c@ucr.ac.cr
+  location: San José, Costa Rica
+  website: https://adrisanchezc.github.io
 
   sections:
-    Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
+    Perfil académico:
+      - >-
+        Matemática y actuaria, PhD en Matemáticas (IMPA, Brasil), con trayectoria en sistemas dinámicos y teoría ergódica, y en particular en la teoría de los exponentes de Lyapunov. Profesora adjunta de la Universidad de Costa Rica e investigadora del CIMPA. Mi investigación combina resultados teóricos publicados en revistas internacionales con aplicaciones en matemática actuarial, aprendizaje automático y modelación. Actualmente curso la Maestría en Estadística en la UCR.
+
+    Formación académica:
+      - institution: Universidad de Costa Rica
+        location: San José, Costa Rica
+        area: Estadística
+        degree: MSc
+        start_date: 2024
+        end_date: present
+      - institution: Instituto de Matemática Pura e Aplicada (IMPA)
+        location: Río de Janeiro, Brasil
+        area: Matemáticas, especialidad en Sistemas Dinámicos
+        degree: PhD
+        start_date: 2014
+        end_date: 2018
         highlights:
-          - Description 1.
-          - Description 2.
-
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
+          - "Tesis: Contributions to the continuity problem for Lyapunov exponents. Orientador: Marcelo Viana."
+      - institution: Instituto de Matemática Pura e Aplicada (IMPA)
+        location: Río de Janeiro, Brasil
+        area: Matemáticas
+        degree: MSc
+        start_date: 2012
+        end_date: 2014
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Orientador: Robert Morris."
+      - institution: Universidad de Costa Rica
+        location: San José, Costa Rica
+        area: Ciencias Actuariales
+        degree: BSc
+        start_date: 2004
+        end_date: 2011
+      - institution: Universidad de Costa Rica
+        location: San José, Costa Rica
+        area: Matemáticas
+        degree: BSc
+        start_date: 2004
+        end_date: 2008
 
-    Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
-        highlights:
-          - Relativity
-          - Description 2.
+    Posiciones académicas:
+      - company: Escuela de Matemática, Universidad de Costa Rica
+        position: Profesora adjunta
+        location: San José, Costa Rica
+        start_date: 2023
+        end_date: present
+      - company: Escuela de Matemática, Universidad de Costa Rica
+        position: Profesora invitada (exbecaria doctora)
+        location: San José, Costa Rica
+        start_date: 2020
+        end_date: 2023
+      - company: Instituto de Ciências Matemáticas e de Computação, Universidade de São Paulo
+        position: Investigadora posdoctoral
+        location: São Carlos, Brasil
+        start_date: 2018
+        end_date: 2020
+      - company: Escuela de Matemática, Universidad de Costa Rica
+        position: Profesora interina
+        location: San José, Costa Rica
+        start_date: 2009
+        end_date: 2012
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
-        highlights:
-          - Description 1.
-          - Description 2.
+    Publicaciones:
+      - title: Hölder regularity of the top Lyapunov exponent for random matrix products with low-dimensional equator
+        authors: [A. C. Barreto, "*A. Sánchez*", E. H. Y. Tall, M. Viana]
+        journal: Preprint, arXiv:2610.17153
+        date: 2026
+        url: https://arxiv.org/abs/2610.17153
+      - title: The continuity problem of Lyapunov exponents for measures with noncompact support
+        authors: ["*A. Sánchez*"]
+        journal: "En Women in Mathematics in Latin America: ICMAM 2024, pp. 191–198. Springer"
+        date: 2026
+      - title: Analyticity of the Lyapunov exponents of random products of quasi-periodic cocycles
+        authors: [J. Bezerra, "*A. Sánchez*", E. H. Y. Tall]
+        journal: Nonlinearity, 36(6), 3467–3482
+        date: 2023
+        url: https://arxiv.org/abs/2111.00683
+      - title: The continuity problem of Lyapunov exponents
+        authors: ["*A. Sánchez*"]
+        journal: En New Trends in Lyapunov Exponents, pp. 141–159. Springer
+        date: 2022
+        url: https://doi.org/10.1007/978-3-031-41316-2_7
+      - title: Equilibrium states for maps isotopic to Anosov
+        authors: [C. F. Álvarez, "*A. Sánchez*", R. Varão]
+        journal: Nonlinearity, 34(6), 4264
+        date: 2021
+        url: https://doi.org/10.1088/1361-6544/ac04c0
+      - title: The set of fiber-bunched cocycles with nonvanishing Lyapunov exponents over a partially hyperbolic map is open
+        authors: [L. Backes, M. Poletti, "*A. Sánchez*"]
+        journal: Mathematical Research Letters, 25(6), 1719–1740
+        date: 2018
+        url: https://arxiv.org/abs/1706.08505
+      - title: Lyapunov exponents of probability distributions with non-compact support
+        authors: ["*A. Sánchez*", M. Viana]
+        journal: Preprint, arXiv:1810.03061
+        date: 2018
+        url: https://arxiv.org/abs/1810.03061
+      - title: Contributions to the continuity problem for Lyapunov exponents
+        authors: ["*A. Sánchez*"]
+        journal: Tesis de PhD, IMPA
+        date: 2018
 
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
+    Proyectos de investigación:
+      - company: "Módulos de continuidad de los exponentes de Lyapunov para cociclos aleatorios de GL(d)"
+        position: Investigadora asociada
+        start_date: 2025
+        end_date: 2026
+      - company: "Uso de modelos de aprendizaje automático para el pronóstico de caudales extremos (mínimos y máximos), en colaboración con el Instituto Costarricense de Electricidad (ICE)"
+        position: Investigadora principal
+        start_date: 2023
+        end_date: 2026
+      - company: "Proyecto de Educación Continua del CIMPA"
+        position: Investigadora principal
+        start_date: 2024
+        end_date: 2026
+      - company: "Estudio de sistemas de producción en contexto de industria 4.0 con enfoque al estudio del trabajo apoyado por herramientas de aprendizaje profundo"
+        position: Investigadora asociada
+        start_date: 2022
+        end_date: 2025
+      - company: "Estudio ergódico mediante herramientas analíticas"
+        position: Investigadora principal
+        start_date: 2023
+        end_date: 2023
+      - company: "Proyecto de Educación Continua del CIMPA"
+        position: Investigadora principal
+        start_date: 2022
+        end_date: 2023
+      - company: "Estudio de estados de equilibrio mediante herramientas analíticas"
+        position: Investigadora principal
+        start_date: 2020
+        end_date: 2022
 
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
+    Investigación aplicada y vinculación:
+      - bullet: "Estudios actuariales (CIMPA, UCR): dos años de experiencia, incluida la supervisión de un estudio de cesantías conforme a la NIC 19, automatizado y generalizado en R."
+      - bullet: Validación de modelos de instituciones financieras.
+      - bullet: Pronóstico de caudales extremos con modelos de aprendizaje automático, desarrollados e implementados en colaboración con el ICE.
 
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
+    Becas y distinciones:
+      - company: Vicerrectoría de Investigación, Universidad de Costa Rica
+        position: Fondo especial de estímulo a la investigación, modalidad Reinserción
+        start_date: 2023
+        end_date: 2025
+      - company: FAPESP, Brasil
+        position: Beca de posdoctorado
+        start_date: 2018
+        end_date: 2020
+      - company: CNPq, Brasil
+        position: Beca de posgrado (maestría y doctorado)
+        start_date: 2012
+        end_date: 2018
+      - company: Universidad de Costa Rica
+        position: Beca complementaria
+        start_date: 2012
+        end_date: 2018
 
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
-        highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
+    Gestión académica y membresías:
+      - company: "18th Conference of the International Federation of Classification Societies"
+        position: Comité organizador
+        start_date: 2023
+        end_date: 2024
+      - company: "XXIV Simposio Internacional de Métodos Matemáticos Aplicados a las Ciencias"
+        position: Comité organizador
+        start_date: 2022
+        end_date: 2024
+      - company: "XXIII Simposio Internacional de Métodos Matemáticos Aplicados a las Ciencias"
+        position: Comité organizador
+        start_date: 2021
+        end_date: 2022
+      - company: "Revista de Matemática: Teoría y Aplicaciones"
+        position: Consejo Editorial
+        start_date: 2021
+        end_date: present
+      - company: "Comisión de la Mujer en Matemática"
+        position: Miembro
+        start_date: 2021
+        end_date: present
+      - company: "Comisión de Equipo de Salud, Escuela de Matemática"
+        position: Miembro
+        start_date: 2021
+        end_date: present
+      - company: "Asociación Mujeres y + en Matemática"
+        position: Miembro
+        start_date: 2021
+        end_date: present
+      - company: "Asociación Mujeres Dinámicas"
+        position: Miembro
+        start_date: 2021
+        end_date: present
 
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
+    Idiomas:
+      - label: Español
+        details: nativo
+      - label: Inglés
+        details: avanzado
+      - label: Portugués
+        details: avanzado
+      - label: Francés
+        details: inicial
 
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
-
-    Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
-
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
-
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
-
-    Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Languages:
-      - name: German
-        summary: "Native speaker"
-
-      - name: English
-        summary: "Fluent"
-
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
-
-    Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-        highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
-
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
-
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+    Herramientas:
+      - label: Programación y análisis
+        details: Python, R, Excel, Power BI
