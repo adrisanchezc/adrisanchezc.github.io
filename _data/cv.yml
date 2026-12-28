@@ -50,8 +50,13 @@ cv:
       - company: Escuela de Matemática, Universidad de Costa Rica
         position: Profesora asociada
         location: San José, Costa Rica
-        start_date: 2023
+        start_date: 2025
         end_date: present
+      - company: Escuela de Matemática, Universidad de Costa Rica
+        position: Profesora adjunta
+        location: San José, Costa Rica
+        start_date: 2023
+        end_date: 2025
       - company: Escuela de Matemática, Universidad de Costa Rica
         position: Profesora invitada (exbecaria doctora)
         location: San José, Costa Rica
